@@ -296,59 +296,6 @@ UART0 is initialized in ECU2 and can be used for serial data transmission and de
 
 The complete system consists of three ECUs connected through CAN communication.
 
-                 ECU1
-          +------------------+
-          |     LPC2129      |
-          |                  |
-          | HC-SR04 Sensor   |
-          |                  |
-          | Distance Data    |
-          +--------+---------+
-                   |
-                   | CAN ID 0x100
-                   |
-             +-----v------+
-             |            |
-             |   CAN BUS  |
-             |            |
-             +-----+------+
-                   |
-                   |
-                   v
-          +------------------+
-          |       ECU2       |
-          |                  |
-          |     LPC2129      |
-          |                  |
-          | Main Controller  |
-          |                  |
-          +----+---------+---+
-               |         |
-               |         |
-               v         v
-              LCD       PWM
-                          |
-                          v
-                    Motor Driver
-                          |
-                          v
-                       DC Motor
-
-
-                 ECU3
-          +------------------+
-          |     LPC2129      |
-          |                  |
-          |  Potentiometer   |
-          |       |          |
-          |   MCP3204 ADC    |
-          |       |          |
-          |      SPI         |
-          +--------+---------+
-                   |
-                   | CAN ID 0x200
-                   |
-                   +----------> CAN BUS
 
 Signal Summary:
 
